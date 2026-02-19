@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- bloc1 -->
+    <fieldset> 
+        <legend>vos coordonnées</legend>
+        <label for="nom">nom:</label>
+        <input type="text" placeholder="votre nom"><br>
+        <label for="prenom">prenom:</label>
+        <input type="text" placeholder="votre prenom"><br>
+        <label for="date">Date de naissance:</label>
+        <input type="date" placeholder="jj/mm/aaaa"><br>
+        <label for="mail">Mail:</label>
+        <input type="email" placeholder="votre mail"><br>
+        <label for="site">votre site:</label>
+        <input type="url" placeholder="https://www.mon-site.com"><br>
+        <label for="code">code:</label>
+        <input type="text"><br>
+        <label for="genre">Genre:</label>
+        <span >
+            <input type="radio">
+            <label for="homme">Homme</label>
+            
+            <input type="radio" >
+            <label for="femme">Femme</label>
+        </span><br>
+        <label for="pays">Pays :</label>
+        <select id="pays">
+            <option value="">Votre pays</option>
+            <optgroup label="Afrique du Nord">
+                <option value="tn">Tunisie</option>
+                <option value="ma">Maroc</option>
+                <option value="dz">Algérie</option>
+            </optgroup>
+            <optgroup label="Europe">
+                <option value="fr">France</option>
+                <option value="be">Belgique</option>
+                <option value="ch">Suisse</option>
+            </optgroup>
+        </select>
+    </fieldset>
+    <!-- bloc2 -->
+     <fieldset>
+        <legend>Vos goûts</legend>
+            <input type="checkbox">
+            <label for="fraise">Tarte aux fraises à la crème d'amandes</label><br>
+            <input type="checkbox">
+            <label for="prune">Tarte aux prunes</label><br>
+            <input type="checkbox">
+            <label for="mirabelles">Tarte rustique aux mirabelles de Lorraine, noisettes et miel</label><br>
+            <textarea  name="description" rows="5" cols="50" placeholder="Décrivez vos goûts en détail :"></textarea>
+     </fieldset>
+     <!-- bloc3 -->
+      <fieldset>
+        <legend>Envoyez nous votre photo</legend>
+        <label for="photo">Choisir un fichier :</label>
+        <input type="file"  accept="image/jpeg,image/png,image/gif"><br>
+      </fieldset>
+</body>
+</html>
